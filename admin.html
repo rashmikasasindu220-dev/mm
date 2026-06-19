@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Earn Hub පාලක පිටුව - වීඩියෝ පාඩම්, සාමාජිකයන් සහ ප්‍රවේශ ඉල්ලීම් කළමනාකරණය." />
+  <title>Earn Hub | පාලක පිටුව</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="පාලක මෙනුව">
+      <a class="brand" href="index.html#home" aria-label="මුල් පිටුවට යන්න">
+        <span class="brand-mark">EH</span>
+        <span class="brand-name">Earn Hub</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="මෙනුව විවෘත කරන්න" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">පාරිභෝගික පිටුව</a>
+        <a href="#requests">ඉල්ලීම්</a>
+        <a href="#videosAdmin">වීඩියෝ</a>
+        <a href="#membersAdmin">සාමාජිකයින්</a>
+        <a href="#reportsAdmin">වාර්තා</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="admin-hero section">
+      <div class="container admin-title-grid">
+        <div class="reveal">
+          <span class="eyebrow light">වෙනම පාලක පිටුව</span>
+          <h1>වීඩියෝ ප්‍රවේශ ඉල්ලීම් පරීක්ෂා කර අනුමත කරන්න.</h1>
+          <p>පාරිභෝගිකයන් තනි වීඩියෝවක් ලෙස ප්‍රවේශය ඉල්ලූ පසු, එම ඉල්ලීම් මෙම පාලක පිටුවේ බලාපොරොත්තු තත්ත්වයෙන් පෙන්වයි. පාලකයාට අනුමත කිරීම, ප්‍රතික්ෂේප කිරීම, වීඩියෝ එකතු කිරීම සහ වාර්තා බැලීම කළ හැකිය.</p>
+        </div>
+        <div class="admin-note-card reveal delay-one">
+          <h2>පාලක උපදෙස්</h2>
+          <p>මෙය ස්ථිතික පරීක්ෂණ අනුවාදයක් බැවින් සියලු දත්ත බ්‍රවුසරයේ තාවකාලික ගබඩාව තුළ තාවකාලිකව සුරැකේ. සැබෑ ව්‍යාපාරයට ආරක්ෂිත සේවාදායකයක්, දත්තගබඩාවක් සහ ආරක්ෂිත වීඩියෝ තැබීමක් අවශ්‍ය වේ.</p>
+          <a class="btn btn-light" href="index.html#videos">පාරිභෝගික පිටුව බලන්න</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admin-login-section" id="adminLoginSection">
+      <div class="container admin-login-grid">
+        <div class="admin-login-card reveal">
+          <span class="eyebrow">පාලක පිවිසුම</span>
+          <h2>පාලක ගිණුමෙන් පිවිසෙන්න</h2>
+          <form id="adminLoginForm">
+            <label>පාලක ඊමේල් ලිපිනය <input id="adminEmail" type="email" තාවකාලික අගය="admin@earnhub.lk" required /></label>
+            <label>රහස් කේතය <input id="adminCode" type="password" තාවකාලික අගය="1234" required /></label>
+            <button class="btn btn-primary full" type="submit">පාලක පිටුවට පිවිසෙන්න</button>
+            <p class="form-message" id="adminLoginMessage"></p>
+          </form>
+        </div>
+        <div class="feature-list reveal delay-one">
+          <article><span>📌</span><div><h3>ඉල්ලීම් පරීක්ෂා කිරීම</h3><p>නම, දුරකථන අංකය, වීඩියෝ පාඩම සහ තත්ත්වය එකම තැනකින් බලන්න.</p></div></article>
+          <article><span>✅</span><div><h3>අනුමත කිරීම</h3><p>ගෙවීම හෝ තහවුරු කිරීම සම්පූර්ණ නම් වීඩියෝ ප්‍රවේශය අනුමත කරන්න.</p></div></article>
+          <article><span>🎬</span><div><h3>වීඩියෝ කළමනාකරණය</h3><p>නව වීඩියෝ පාඩම් එකතු කිරීම සහ අනවශ්‍ය පාඩම් ඉවත් කිරීම කළ හැකිය.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admin-panel-section" id="adminPanelSection" hidden>
+      <div class="container">
+        <div class="admin-panel-header reveal">
+          <div>
+            <span class="eyebrow">පාලක මණ්ඩලය</span>
+            <h2>Earn Hub පාලක පුවරුව</h2>
+          </div>
+          <button class="btn btn-soft" id="adminLogoutBtn" type="button">පිටවන්න</button>
+        </div>
+
+        <div class="admin-stats" id="adminStats"></div>
+
+        <section class="admin-block reveal" id="requests">
+          <div class="block-heading">
+            <div><h3>වීඩියෝ ප්‍රවේශ ඉල්ලීම්</h3><p>පාරිභෝගිකයා ඉල්ලූ සෑම වීඩියෝවක්ම වෙන වෙනම අනුමත කිරීම හෝ ප්‍රතික්ෂේප කිරීම කළ හැකිය.</p></div>
+            <button class="btn btn-soft" id="clearRejectedBtn" type="button">ප්‍රතික්ෂේපිත ඉල්ලීම් ඉවත් කරන්න</button>
+          </div>
+          <div class="table-wrap"><table class="data-table"><thead><tr><th>නම</th><th>දුරකථන</th><th>වීඩියෝ පාඩම</th><th>තත්ත්වය</th><th>ක්‍රියාව</th></tr></thead><tbody id="adminRequestsTable"></tbody></table></div>
+        </section>
+
+        <section class="admin-block reveal" id="videosAdmin">
+          <div class="block-heading"><div><h3>වීඩියෝ පාඩම් කළමනාකරණය</h3><p>පාරිභෝගික පිටුවේ පෙන්වන වීඩියෝ කාඩ්පත් මෙතැනින් වෙනස් කළ හැකිය.</p></div></div>
+          <form class="video-admin-form" id="addVideoForm">
+            <label>වීඩියෝ නම <input id="videoTitleInput" type="text" තාවකාලික අගය="උදා: දත්ත ඇතුළත් කිරීම මූලික පාඩම" required /></label>
+            <label>කාණ්ඩය <input id="videoCategoryInput" type="text" තාවකාලික අගය="උදා: දත්ත ඇතුළත් කිරීම" required /></label>
+            <label>මිල <input id="videoPriceInput" type="text" තාවකාලික අගය="උදා: රු. 1500" required /></label>
+            <label>කාලය <input id="videoDurationInput" type="text" තාවකාලික අගය="උදා: මිනිත්තු 45" required /></label>
+            <label>මට්ටම <input id="videoLevelInput" type="text" තාවකාලික අගය="උදා: ආරම්භක" required /></label>
+            <label class="wide-field">විස්තරය <textarea id="videoDescInput" rows="3" තාවකාලික අගය="වීඩියෝ පාඩමේ කෙටි විස්තරය" required></textarea></label>
+            <label class="wide-field">වීඩියෝ සබැඳිය <input id="videoUrlInput" type="url" තාවකාලික අගය="https://example.com/video" /></label>
+            <button class="btn btn-primary" type="submit">නව වීඩියෝව එකතු කරන්න</button>
+          </form>
+          <div class="admin-video-list" id="adminVideoList"></div>
+        </section>
+
+        <section class="admin-block reveal" id="membersAdmin">
+          <div class="block-heading"><div><h3>සාමාජිකයින්</h3><p>ලියාපදිංචි වූ පරීක්ෂණ පරිශීලකයන්ගේ මූලික විස්තර.</p></div></div>
+          <div class="table-wrap"><table class="data-table"><thead><tr><th>නම</th><th>දුරකථන</th><th>ඊමේල්</th><th>ඉල්ලීම්</th></tr></thead><tbody id="adminMembersTable"></tbody></table></div>
+        </section>
+
+        <section class="admin-block reveal" id="reportsAdmin">
+          <div class="block-heading"><div><h3>වාර්තා</h3><p>මෙය පරීක්ෂණ වාර්තා ප්‍රදේශයකි. සැබෑ ව්‍යාපෘතියක මාසික ආදායම, ගෙවීම් තහවුරු කිරීම් සහ විශ්ලේෂණ දත්ත පසුපස සේවාදායක පද්ධතියෙන් ලබාගත යුතුය.</p></div></div>
+          <div class="report-grid" id="reportGrid"></div>
+          <div class="admin-actions-row">
+            <button class="btn btn-danger" id="resetDemoBtn" type="button">පරීක්ෂණ දත්ත නැවත සකසන්න</button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">© <span id="year"></span> Earn Hub. පාලක පරීක්ෂණ පිටුව.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
